@@ -1,2 +1,2 @@
 # ritam-track-record
-Prospective systematic equity paper portfolio track record
+Daily portfolio track record - proff of work
