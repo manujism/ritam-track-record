@@ -1,0 +1,105 @@
+{
+  "entry_date": "2026-12-01",
+  "holdings": [
+    {
+      "symbol": "MCX",
+      "industry": "Financial Services",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "IGIL",
+      "industry": "Services",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "HINDZINC",
+      "industry": "Metals & Mining",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "CASTROLIND",
+      "industry": "Oil Gas & Consumable Fuels",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "COALINDIA",
+      "industry": "Oil Gas & Consumable Fuels",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "BSE",
+      "industry": "Financial Services",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "GILLETTE",
+      "industry": "Fast Moving Consumer Goods",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "COLPAL",
+      "industry": "Fast Moving Consumer Goods",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "ANANDRATHI",
+      "industry": "Financial Services",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "NESTLEIND",
+      "industry": "Fast Moving Consumer Goods",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "NATIONALUM",
+      "industry": "Metals & Mining",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "GVT&D",
+      "industry": "Capital Goods",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "GLAXO",
+      "industry": "Healthcare",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "ACUTAAS",
+      "industry": "Healthcare",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "DIVISLAB",
+      "industry": "Healthcare",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "RUBICON",
+      "industry": "Healthcare",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "OFSS",
+      "industry": "Information Technology",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "industry": "Automobile and Auto Components",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "CUPID",
+      "industry": "Fast Moving Consumer Goods",
+      "target_weight": 0.05
+    },
+    {
+      "symbol": "CAMS",
+      "industry": "Financial Services",
+      "target_weight": 0.05
+    }
+  ]
+}

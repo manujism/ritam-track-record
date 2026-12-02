@@ -1,0 +1,27 @@
+{
+  "frozen_at": "2026-11-30T18:54:54.232042+05:30",
+  "entry_date": "2026-12-01",
+  "methodology_version": "2026-11-30-v2-38-owner-accepted",
+  "website_targets_sha256": "8acde21d4be85b8f7e40720ed84b2067d4b509e7787f8f85f16ec48f483d8f6a",
+  "original_targets_sha256": "3716541781a7e96fa82829f6850079a613b0381a7185c4bdce2197158203a2b4",
+  "independent_timestamp": "Pending",
+  "regime": "Neutral",
+  "regime_probability": 98.9641,
+  "eligible": 214,
+  "rankable": 210,
+  "factors": 38,
+  "tilts": [
+    [
+      "Quality",
+      19.9578
+    ],
+    [
+      "Momentum",
+      15.0843
+    ],
+    [
+      "Value",
+      14.9627
+    ]
+  ]
+}
