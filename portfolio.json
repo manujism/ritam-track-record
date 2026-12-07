@@ -1,7 +1,7 @@
 {
   "inception": "2026-12-01",
-  "as_of": "2026-12-04",
-  "observations": 3,
+  "as_of": "2026-12-07",
+  "observations": 4,
   "performance": [
     {
       "date": "2026-12-01",
@@ -26,6 +26,12 @@
       "portfolio": 1006933.5366058336,
       "nifty500_price": 24066.25,
       "nifty50_price": 25698.900390625
+    },
+    {
+      "date": "2026-12-07",
+      "portfolio": 1012695.0257059659,
+      "nifty500_price": 24236.900390625,
+      "nifty50_price": 25921.19921875
     }
   ],
   "entry_baseline": {
@@ -36,19 +42,19 @@
   },
   "returns": {
     "Since inception": {
-      "portfolio": 0.6933536605833623,
-      "nifty500_price": -1.0722593879398445,
-      "nifty50_price": -1.2831770435153156
+      "portfolio": 1.2695025705965923,
+      "nifty500_price": -0.37077670662901685,
+      "nifty50_price": -0.4292636960222418
     },
     "MTD": {
-      "portfolio": 0.6933536605833623,
-      "nifty500_price": -1.0722593879398445,
-      "nifty50_price": -1.2831770435153156
+      "portfolio": 1.2695025705965923,
+      "nifty500_price": -0.37077670662901685,
+      "nifty50_price": -0.4292636960222418
     },
     "1 Day": {
-      "portfolio": 0.2170022851720521,
-      "nifty500_price": 0.0706882751021265,
-      "nifty50_price": 0.19650424245083453
+      "portfolio": 0.57218166747659,
+      "nifty500_price": 0.7090859216745349,
+      "nifty50_price": 0.865012995677028
     },
     "3M": {
       "portfolio": null,
@@ -81,7 +87,7 @@
     {
       "month": "2026-12",
       "entry_date": "2026-12-01",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "holdings": [
         {
           "symbol": "MCX",
@@ -91,12 +97,12 @@
           "quantity": 12,
           "invested_amount": 48600.0,
           "residual_cash": 1278.5,
-          "current_value": 49347.59765625,
-          "current_weight": 4.9007800279043865,
+          "current_value": 48864.0,
+          "current_weight": 4.825144664449805,
           "entry_price": 4050.0,
-          "last_close": 4112.2998046875,
-          "return_pct": 1.5382667824074074,
-          "contribution_pp": 0.062609765625,
+          "last_close": 4072.0,
+          "return_pct": 0.5432098765432098,
+          "contribution_pp": 0.01425,
           "dividends": 0.0
         },
         {
@@ -107,12 +113,12 @@
           "quantity": 105,
           "invested_amount": 49560.0,
           "residual_cash": 316.1,
-          "current_value": 52515.74935913086,
-          "current_weight": 5.215413674287846,
+          "current_value": 51045.74935913086,
+          "current_weight": 5.040584585032996,
           "entry_price": 472.0,
-          "last_close": 500.1499938964844,
-          "return_pct": 5.963981757729741,
-          "contribution_pp": 0.2831849359130859,
+          "last_close": 486.1499938964844,
+          "return_pct": 2.9978800628144864,
+          "contribution_pp": 0.13618493591308595,
           "dividends": 0.0
         },
         {
@@ -123,12 +129,12 @@
           "quantity": 92,
           "invested_amount": 49643.19775390625,
           "residual_cash": 232.69425170898438,
-          "current_value": 49505.19775390625,
-          "current_weight": 4.916431517494006,
+          "current_value": 50857.598876953125,
+          "current_weight": 5.0220054000462255,
           "entry_price": 539.5999755859375,
-          "last_close": 538.0999755859375,
-          "return_pct": -0.2779837042007256,
-          "contribution_pp": -0.026210799438476564,
+          "last_close": 552.7999877929688,
+          "return_pct": 2.4462588592035615,
+          "contribution_pp": 0.10902931286621094,
           "dividends": 0.0
         },
         {
@@ -139,12 +145,12 @@
           "quantity": 264,
           "invested_amount": 49806.240966796875,
           "residual_cash": 69.2434307861328,
-          "current_value": 50067.598388671875,
-          "current_weight": 4.972284323495618,
+          "current_value": 50524.3212890625,
+          "current_weight": 4.989095434120572,
           "entry_price": 188.66000366210938,
-          "last_close": 189.64999389648438,
-          "return_pct": 0.5247483383643283,
-          "contribution_pp": 0.013684181945800782,
+          "last_close": 191.3800048828125,
+          "return_pct": 1.4417476772525963,
+          "contribution_pp": 0.059356471984863275,
           "dividends": 0.0
         },
         {
@@ -155,12 +161,12 @@
           "quantity": 127,
           "invested_amount": 49657.0,
           "residual_cash": 218.85750000000002,
-          "current_value": 49212.5,
-          "current_weight": 4.8873632877384585,
+          "current_value": 49593.5,
+          "current_weight": 4.897180171831848,
           "entry_price": 391.0,
-          "last_close": 387.5,
-          "return_pct": -0.8951406649616368,
-          "contribution_pp": -0.056864250000000005,
+          "last_close": 390.5,
+          "return_pct": -0.1278772378516624,
+          "contribution_pp": -0.01876425,
           "dividends": 0.0
         },
         {
@@ -171,12 +177,12 @@
           "quantity": 12,
           "invested_amount": 48420.0,
           "residual_cash": 1458.95,
-          "current_value": 49456.798828125,
-          "current_weight": 4.9116249514177195,
+          "current_value": 48946.798828125,
+          "current_weight": 4.833320751625436,
           "entry_price": 4035.0,
-          "last_close": 4121.39990234375,
-          "return_pct": 2.141261520291202,
-          "contribution_pp": 0.0915748828125,
+          "last_close": 4078.89990234375,
+          "return_pct": 1.0879777532527881,
+          "contribution_pp": 0.0405748828125,
           "dividends": 0.0
         },
         {
@@ -187,12 +193,12 @@
           "quantity": 6,
           "invested_amount": 43662.0,
           "residual_cash": 6228.845,
-          "current_value": 45255.0,
-          "current_weight": 4.494338340596473,
+          "current_value": 45906.0,
+          "current_weight": 4.533052778451063,
           "entry_price": 7277.0,
-          "last_close": 7542.5,
-          "return_pct": 3.648481517108699,
-          "contribution_pp": 0.1483845,
+          "last_close": 7651.0,
+          "return_pct": 5.139480555173836,
+          "contribution_pp": 0.21348449999999997,
           "dividends": 0.0
         },
         {
@@ -203,12 +209,12 @@
           "quantity": 27,
           "invested_amount": 48843.0,
           "residual_cash": 1034.8925,
-          "current_value": 47082.601318359375,
-          "current_weight": 4.675840023867431,
+          "current_value": 46710.0,
+          "current_weight": 4.6124448935095455,
           "entry_price": 1809.0,
-          "last_close": 1743.800048828125,
-          "return_pct": -3.604198516963792,
-          "contribution_pp": -0.1882506181640625,
+          "last_close": 1730.0,
+          "return_pct": -4.367053620784964,
+          "contribution_pp": -0.22551075,
           "dividends": 0.0
         },
         {
@@ -219,12 +225,12 @@
           "quantity": 20,
           "invested_amount": 48800.0,
           "residual_cash": 1078.0,
-          "current_value": 48720.0,
-          "current_weight": 4.838452413078338,
+          "current_value": 48800.0,
+          "current_weight": 4.818824894096891,
           "entry_price": 2440.0,
-          "last_close": 2436.0,
-          "return_pct": -0.16393442622950818,
-          "contribution_pp": -0.0202,
+          "last_close": 2440.0,
+          "return_pct": 0.0,
+          "contribution_pp": -0.0122,
           "dividends": 0.0
         },
         {
@@ -235,12 +241,12 @@
           "quantity": 38,
           "invested_amount": 49859.799072265625,
           "residual_cash": 15.55143005371093,
-          "current_value": 49179.59814453125,
-          "current_weight": 4.884095757730504,
+          "current_value": 49780.0,
+          "current_weight": 4.915596377625886,
           "entry_price": 1312.0999755859375,
-          "last_close": 1294.199951171875,
-          "return_pct": -1.3642271737768292,
-          "contribution_pp": -0.0804850425415039,
+          "last_close": 1310.0,
+          "return_pct": -0.1600469190619202,
+          "contribution_pp": -0.020444856994628908,
           "dividends": 0.0
         },
         {
@@ -251,12 +257,12 @@
           "quantity": 161,
           "invested_amount": 49716.79803466797,
           "residual_cash": 158.9099702453613,
-          "current_value": 48452.95196533203,
-          "current_weight": 4.811931493379096,
+          "current_value": 49241.850982666016,
+          "current_weight": 4.862456093169682,
           "entry_price": 308.79998779296875,
-          "last_close": 300.95001220703125,
-          "return_pct": -2.542090639977752,
-          "contribution_pp": -0.13881380644226074,
+          "last_close": 305.8500061035156,
+          "return_pct": -0.9553049890114973,
+          "contribution_pp": -0.0599239047088623,
           "dividends": 0.0
         },
         {
@@ -267,12 +273,12 @@
           "quantity": 11,
           "invested_amount": 48400.0,
           "residual_cash": 1479.0,
-          "current_value": 46948.0,
-          "current_weight": 4.662472575722533,
+          "current_value": 45595.0,
+          "current_weight": 4.502342644392372,
           "entry_price": 4400.0,
-          "last_close": 4268.0,
-          "return_pct": -3.0,
-          "contribution_pp": -0.1573,
+          "last_close": 4145.0,
+          "return_pct": -5.795454545454546,
+          "contribution_pp": -0.2926,
           "dividends": 0.0
         },
         {
@@ -283,12 +289,12 @@
           "quantity": 17,
           "invested_amount": 48263.0,
           "residual_cash": 1616.3425,
-          "current_value": 49526.100830078125,
-          "current_weight": 4.918507431684166,
+          "current_value": 50746.70166015625,
+          "current_weight": 5.011054697812889,
           "entry_price": 2839.0,
-          "last_close": 2913.300048828125,
-          "return_pct": 2.6171204236747094,
-          "contribution_pp": 0.1142443330078125,
+          "last_close": 2985.10009765625,
+          "return_pct": 5.146181671583304,
+          "contribution_pp": 0.23630441601562502,
           "dividends": 0.0
         },
         {
@@ -299,12 +305,12 @@
           "quantity": 12,
           "invested_amount": 48840.0,
           "residual_cash": 1037.9,
-          "current_value": 50158.798828125,
-          "current_weight": 4.98134156869976,
+          "current_value": 52044.0,
+          "current_weight": 5.139158253860217,
           "entry_price": 4070.0,
-          "last_close": 4179.89990234375,
-          "return_pct": 2.7002433008292384,
-          "contribution_pp": 0.11966988281250002,
+          "last_close": 4337.0,
+          "return_pct": 6.560196560196561,
+          "contribution_pp": 0.30819,
           "dividends": 0.0
         },
         {
@@ -315,12 +321,12 @@
           "quantity": 4,
           "invested_amount": 47604.0,
           "residual_cash": 2276.99,
-          "current_value": 51364.0,
-          "current_weight": 5.10103180922323,
+          "current_value": 51500.0,
+          "current_weight": 5.085440205860449,
           "entry_price": 11901.0,
-          "last_close": 12841.0,
-          "return_pct": 7.898495924712209,
-          "contribution_pp": 0.364099,
+          "last_close": 12875.0,
+          "return_pct": 8.184186202840097,
+          "contribution_pp": 0.377699,
           "dividends": 0.0
         },
         {
@@ -331,12 +337,12 @@
           "quantity": 26,
           "invested_amount": 48633.0,
           "residual_cash": 1245.4175,
-          "current_value": 51485.19873046875,
-          "current_weight": 5.113068227324596,
+          "current_value": 51220.0,
+          "current_weight": 5.05779121056645,
           "entry_price": 1870.5,
-          "last_close": 1980.199951171875,
-          "return_pct": 5.864739437149158,
-          "contribution_pp": 0.273061623046875,
+          "last_close": 1970.0,
+          "return_pct": 5.319433306602512,
+          "contribution_pp": 0.24654175,
           "dividends": 0.0
         },
         {
@@ -347,12 +353,12 @@
           "quantity": 5,
           "invested_amount": 48200.0,
           "residual_cash": 1679.5,
-          "current_value": 47265.0,
-          "current_weight": 4.693954296062143,
+          "current_value": 48720.0,
+          "current_weight": 4.810925181155749,
           "entry_price": 9640.0,
-          "last_close": 9453.0,
-          "return_pct": -1.9398340248962656,
-          "contribution_pp": -0.10555,
+          "last_close": 9744.0,
+          "return_pct": 1.0788381742738589,
+          "contribution_pp": 0.03995,
           "dividends": 0.0
         },
         {
@@ -363,12 +369,12 @@
           "quantity": 8,
           "invested_amount": 44968.0,
           "residual_cash": 4919.58,
-          "current_value": 43304.0,
-          "current_weight": 4.3005817589479545,
+          "current_value": 43320.0,
+          "current_weight": 4.277694557628634,
           "entry_price": 5621.0,
-          "last_close": 5413.0,
-          "return_pct": -3.700409179861235,
-          "contribution_pp": -0.177642,
+          "last_close": 5415.0,
+          "return_pct": -3.664828322362569,
+          "contribution_pp": -0.176042,
           "dividends": 0.0
         },
         {
@@ -379,12 +385,12 @@
           "quantity": 118,
           "invested_amount": 49825.5,
           "residual_cash": 49.93625,
-          "current_value": 51908.199279785156,
-          "current_weight": 5.1550770128043455,
+          "current_value": 53542.5,
+          "current_weight": 5.287129751888992,
           "entry_price": 422.25,
-          "last_close": 439.8999938964844,
-          "return_pct": 4.179986713199378,
-          "contribution_pp": 0.19581355297851563,
+          "last_close": 453.75,
+          "return_pct": 7.460035523978686,
+          "contribution_pp": 0.359243625,
           "dividends": 0.0
         },
         {
@@ -395,32 +401,32 @@
           "quantity": 67,
           "invested_amount": 49325.400817871094,
           "residual_cash": 551.2856800842285,
-          "current_value": 49218.19836425781,
-          "current_weight": 4.887929200388167,
+          "current_value": 48762.599182128906,
+          "current_weight": 4.8151316975350715,
           "entry_price": 736.2000122070312,
-          "last_close": 734.5999755859375,
-          "return_pct": -0.217337217408765,
-          "contribution_pp": -0.023051595565795897,
+          "last_close": 727.7999877929688,
+          "return_pct": -1.1409975923363986,
+          "contribution_pp": -0.06861151377868652,
           "dividends": 0.0
         }
       ],
       "initial_cash_weight": 2.70120425531683,
-      "current_cash_weight": 2.6774803081532346,
+      "current_cash_weight": 2.6636257553392206,
       "debt": {
         "initial_value": 26946.496012878502,
-        "current_value": 26960.447158812134,
+        "current_value": 26974.40552774325,
         "initial_weight": 2.70120425531683,
-        "current_weight": 2.6774803081532346,
+        "current_weight": 2.6636257553392206,
         "annual_rate_pct": 6.5,
         "monthly_rate_pct": 0.526169427684775,
-        "interest": 13.951145933631778,
-        "contribution_pp": 0.0013951145933631779
+        "interest": 27.909514864746598,
+        "contribution_pp": 0.00279095148647466
       }
     }
   ],
   "entry_day_net_return_pct": 0.22616301986695397,
-  "capital_return_pct": 0.6933536605833623,
+  "capital_return_pct": 1.2695025705965923,
   "status": "Paper portfolio \u00b7 Yahoo Finance estimates",
   "comparison_basis": "Entry-session open comparison; price indices, not TRI. Whole shares, 25 bps entry costs, modeled debt sleeve at 6.5% effective annual yield; dividends credited on ex-date as a paper assumption. Yahoo prices may be split-adjusted; splits require reconciliation. Risk-free rate assumed zero for risk ratios.",
-  "updated_at": "2026-12-04T19:52:20.065032+05:30"
+  "updated_at": "2026-12-07T16:12:21.680860+05:30"
 }
